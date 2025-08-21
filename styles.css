@@ -1,0 +1,37 @@
+/* vr-today-colour-v10c styles */
+:root{
+  --blue-grey: #B4C6E7;
+  --gold-accent4-light40: #F6E08D;
+  --orange-accent2-light40: #F6B26B;
+  --company-grey: #CCCCCC;
+  --company-green: #A6C39F;
+  --border-x3: 3px;
+  --text: #000;
+  --cell-h: 64px;
+}
+body{ margin:0; background:#fff; color:var(--text); font-family: Calibri, Arial, Helvetica, sans-serif; }
+.today-grid{
+  display:grid;
+  grid-template-columns: 1.5fr 0.5fr repeat(15, 1fr);
+  grid-template-rows: repeat(12, var(--cell-h));
+  width: min(1400px,95vw);
+  margin:24px auto;
+}
+.cell{
+  display:flex; align-items:center; justify-content:center;
+  border:1px solid #000;
+  font-weight:700;
+}
+.header{ font-size:16pt; background: var(--company-grey); }
+.menu-bar{
+  font-size:20pt; font-weight:700;
+  border: var(--border-x3) solid #000;
+}
+.menu-enquiries{ background: var(--gold-accent4-light40); }
+.menu-reports{ background: var(--orange-accent2-light40); }
+.menu-setup{ background: var(--company-green); }
+.menu-logout{ background: var(--blue-grey); }
+/* Heavy borders for Column A groups */
+.a1.a2, .a3.a10, .a11.a12{ border: var(--border-x3) solid #000 !important; }
+/* Enlarge G logo */
+.g-logo{ width:100%; height:100%; object-fit:contain; transform: scale(1.4); transform-origin:center; }
